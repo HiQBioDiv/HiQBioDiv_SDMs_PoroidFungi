@@ -20,6 +20,8 @@ render_expert_scores(species_result)
 <!-- BEGIN USER:expert_evaluation -->
 
 
+
+
 <!-- END USER:expert_evaluation -->
 
 ```{r, echo=FALSE, results='asis', warning=FALSE, message=FALSE}
@@ -34,7 +36,9 @@ render_prioritization_summary(species_result)
 <!-- BEGIN USER:version_evolution -->
 
 
+
 Describe model-version changes here. R chunks may be included in this block.
+
 
 
 <!-- END USER:version_evolution -->
