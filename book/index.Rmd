@@ -110,6 +110,7 @@ Administration and Regional Development.
 
 
 
+
 ```{r, eval=FALSE, echo=FALSE}
 
 # konsolē
