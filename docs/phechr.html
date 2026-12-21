@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Phellinus chrysoloma (PHECHR) | HiQBioDiv results: Poroid Fungi</title>
+  <meta name="description" content="<p>Species distribution modelling results and their post-processing for a
+HiQBioDiv taxonomic group: <strong>Poroid Fungi</strong>.</p>" />
+  <meta name="generator" content="bookdown 0.48 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="Phellinus chrysoloma (PHECHR) | HiQBioDiv results: Poroid Fungi" />
+  <meta property="og:type" content="book" />
+  
+  <meta property="og:description" content="<p>Species distribution modelling results and their post-processing for a
+HiQBioDiv taxonomic group: <strong>Poroid Fungi</strong>.</p>" />
+  <meta name="github-repo" content="HiQBioDiv/HiQBioDiv_SDMs_PoroidFungi" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Phellinus chrysoloma (PHECHR) | HiQBioDiv results: Poroid Fungi" />
+  
+  <meta name="twitter:description" content="<p>Species distribution modelling results and their post-processing for a
+HiQBioDiv taxonomic group: <strong>Poroid Fungi</strong>.</p>" />
+  
+
+<meta name="author" content="Andris Avotins" />
+
+
+<meta name="date" content="2026-01-01" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="phasch.html"/>
+<link rel="next" href="sidlen.html"/>
+<script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="libs/codefolding-lua-1.1/codefolding-lua.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+<style type="text/css">
+/* Used with Pandoc 2.11+ new --citeproc when CSL is used */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}
+</style>
+
+<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="./">HiQBioDiv SDMs Poroid Fungi</a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>About</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#contents-and-organisation"><i class="fa fa-check"></i>Contents and organisation</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#intended-use-and-limitations"><i class="fa fa-check"></i>Intended use and limitations</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#data-availability"><i class="fa fa-check"></i>Data availability</a></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#funding"><i class="fa fa-check"></i>Funding</a></li>
+</ul></li>
+<li class="chapter" data-level="1" data-path="terminology-and-acronyms.html"><a href="terminology-and-acronyms.html"><i class="fa fa-check"></i><b>1</b> Terminology and acronyms</a>
+<ul>
+<li class="chapter" data-level="" data-path="terminology-and-acronyms.html"><a href="terminology-and-acronyms.html#acronyms-and-abbreviations"><i class="fa fa-check"></i>Acronyms and abbreviations</a></li>
+<li class="chapter" data-level="" data-path="terminology-and-acronyms.html"><a href="terminology-and-acronyms.html#key-terminology"><i class="fa fa-check"></i>Key terminology</a></li>
+</ul></li>
+<li class="chapter" data-level="2" data-path="workflow.html"><a href="workflow.html"><i class="fa fa-check"></i><b>2</b> HiQBioDiv workflow</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="workflow.html"><a href="workflow.html#presences"><i class="fa fa-check"></i><b>2.1</b> Occurrence records</a></li>
+<li class="chapter" data-level="2.2" data-path="workflow.html"><a href="workflow.html#egvs"><i class="fa fa-check"></i><b>2.2</b> Ecogeographical variables</a></li>
+<li class="chapter" data-level="2.3" data-path="workflow.html"><a href="workflow.html#sdms"><i class="fa fa-check"></i><b>2.3</b> Habitat suitability modelling</a></li>
+<li class="chapter" data-level="2.4" data-path="workflow.html"><a href="workflow.html#associations"><i class="fa fa-check"></i><b>2.4</b> Associations</a></li>
+<li class="chapter" data-level="2.5" data-path="workflow.html"><a href="workflow.html#prioritisation"><i class="fa fa-check"></i><b>2.5</b> Site prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="species-accounts.html"><a href="species-accounts.html"><i class="fa fa-check"></i><b>3</b> Species accounts</a></li>
+<li class="chapter" data-level="" data-path="flacit.html"><a href="flacit.html"><i class="fa fa-check"></i><em>Flaviporus citrinellus</em> (FLACIT)</a>
+<ul>
+<li class="chapter" data-level="" data-path="flacit.html"><a href="flacit.html#model-description"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="flacit.html"><a href="flacit.html#expert-assessment-scores"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="flacit.html"><a href="flacit.html#statistical-evaluation"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="flacit.html"><a href="flacit.html#conservation-prioritisation-summary"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="flacit.html"><a href="flacit.html#model-development-history"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="flacit.html"><a href="flacit.html#habitat-suitability"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="flacit.html"><a href="flacit.html#model-thresholds"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="flacit.html"><a href="flacit.html#variable-importance"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="flacit.html"><a href="flacit.html#marginal-responses"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="flacit.html"><a href="flacit.html#habitat-and-conservation-associations"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="flacit.html"><a href="flacit.html#conservation-prioritisation"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="fusfer.html"><a href="fusfer.html"><i class="fa fa-check"></i><em>Fuscoporia ferruginosa</em> (FUSFER)</a>
+<ul>
+<li class="chapter" data-level="" data-path="fusfer.html"><a href="fusfer.html#model-description-1"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="fusfer.html"><a href="fusfer.html#expert-assessment-scores-1"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="fusfer.html"><a href="fusfer.html#statistical-evaluation-1"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="fusfer.html"><a href="fusfer.html#conservation-prioritisation-summary-1"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="fusfer.html"><a href="fusfer.html#model-development-history-1"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="fusfer.html"><a href="fusfer.html#habitat-suitability-1"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="fusfer.html"><a href="fusfer.html#model-thresholds-1"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="fusfer.html"><a href="fusfer.html#variable-importance-1"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="fusfer.html"><a href="fusfer.html#marginal-responses-1"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="fusfer.html"><a href="fusfer.html#habitat-and-conservation-associations-1"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="fusfer.html"><a href="fusfer.html#conservation-prioritisation-1"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="glopan.html"><a href="glopan.html"><i class="fa fa-check"></i><em>Gloeoporus pannocinctus</em> (GLOPAN)</a>
+<ul>
+<li class="chapter" data-level="" data-path="glopan.html"><a href="glopan.html#model-description-2"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="glopan.html"><a href="glopan.html#expert-assessment-scores-2"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="glopan.html"><a href="glopan.html#statistical-evaluation-2"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="glopan.html"><a href="glopan.html#conservation-prioritisation-summary-2"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="glopan.html"><a href="glopan.html#model-development-history-2"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="glopan.html"><a href="glopan.html#habitat-suitability-2"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="glopan.html"><a href="glopan.html#model-thresholds-2"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="glopan.html"><a href="glopan.html#variable-importance-2"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="glopan.html"><a href="glopan.html#marginal-responses-2"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="glopan.html"><a href="glopan.html#habitat-and-conservation-associations-2"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="glopan.html"><a href="glopan.html#conservation-prioritisation-2"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="hapcro.html"><a href="hapcro.html"><i class="fa fa-check"></i><em>Hapalopilus croceus</em> (HAPCRO)</a>
+<ul>
+<li class="chapter" data-level="" data-path="hapcro.html"><a href="hapcro.html#model-description-3"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="hapcro.html"><a href="hapcro.html#expert-assessment-scores-3"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="hapcro.html"><a href="hapcro.html#statistical-evaluation-3"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="hapcro.html"><a href="hapcro.html#conservation-prioritisation-summary-3"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="hapcro.html"><a href="hapcro.html#model-development-history-3"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="hapcro.html"><a href="hapcro.html#habitat-suitability-3"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="hapcro.html"><a href="hapcro.html#model-thresholds-3"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="hapcro.html"><a href="hapcro.html#variable-importance-3"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="hapcro.html"><a href="hapcro.html#marginal-responses-3"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="hapcro.html"><a href="hapcro.html#habitat-and-conservation-associations-3"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="hapcro.html"><a href="hapcro.html#conservation-prioritisation-3"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="hercor.html"><a href="hercor.html"><i class="fa fa-check"></i><em>Hericium coralloides</em> (HERCOR)</a>
+<ul>
+<li class="chapter" data-level="" data-path="hercor.html"><a href="hercor.html#model-description-4"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="hercor.html"><a href="hercor.html#expert-assessment-scores-4"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="hercor.html"><a href="hercor.html#statistical-evaluation-4"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="hercor.html"><a href="hercor.html#conservation-prioritisation-summary-4"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="hercor.html"><a href="hercor.html#model-development-history-4"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="hercor.html"><a href="hercor.html#habitat-suitability-4"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="hercor.html"><a href="hercor.html#model-thresholds-4"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="hercor.html"><a href="hercor.html#variable-importance-4"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="hercor.html"><a href="hercor.html#marginal-responses-4"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="hercor.html"><a href="hercor.html#habitat-and-conservation-associations-4"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="hercor.html"><a href="hercor.html#conservation-prioritisation-4"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="junpse.html"><a href="junpse.html"><i class="fa fa-check"></i><em>Junghuhnia pseudozilingiana</em> (JUNPSE)</a>
+<ul>
+<li class="chapter" data-level="" data-path="junpse.html"><a href="junpse.html#model-description-5"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="junpse.html"><a href="junpse.html#expert-assessment-scores-5"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="junpse.html"><a href="junpse.html#statistical-evaluation-5"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="junpse.html"><a href="junpse.html#conservation-prioritisation-summary-5"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="junpse.html"><a href="junpse.html#model-development-history-5"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="junpse.html"><a href="junpse.html#habitat-suitability-5"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="junpse.html"><a href="junpse.html#model-thresholds-5"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="junpse.html"><a href="junpse.html#variable-importance-5"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="junpse.html"><a href="junpse.html#marginal-responses-5"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="junpse.html"><a href="junpse.html#habitat-and-conservation-associations-5"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="junpse.html"><a href="junpse.html#conservation-prioritisation-5"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="phasch.html"><a href="phasch.html"><i class="fa fa-check"></i><em>Phaeolus schweinitzii</em> (PHASCH)</a>
+<ul>
+<li class="chapter" data-level="" data-path="phasch.html"><a href="phasch.html#model-description-6"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="phasch.html"><a href="phasch.html#expert-assessment-scores-6"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="phasch.html"><a href="phasch.html#statistical-evaluation-6"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="phasch.html"><a href="phasch.html#conservation-prioritisation-summary-6"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="phasch.html"><a href="phasch.html#model-development-history-6"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="phasch.html"><a href="phasch.html#habitat-suitability-6"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="phasch.html"><a href="phasch.html#model-thresholds-6"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="phasch.html"><a href="phasch.html#variable-importance-6"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="phasch.html"><a href="phasch.html#marginal-responses-6"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="phasch.html"><a href="phasch.html#habitat-and-conservation-associations-6"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="phasch.html"><a href="phasch.html#conservation-prioritisation-6"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="phechr.html"><a href="phechr.html"><i class="fa fa-check"></i><em>Phellinus chrysoloma</em> (PHECHR)</a>
+<ul>
+<li class="chapter" data-level="" data-path="phechr.html"><a href="phechr.html#model-description-7"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="phechr.html"><a href="phechr.html#expert-assessment-scores-7"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="phechr.html"><a href="phechr.html#statistical-evaluation-7"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="phechr.html"><a href="phechr.html#conservation-prioritisation-summary-7"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="phechr.html"><a href="phechr.html#model-development-history-7"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="phechr.html"><a href="phechr.html#habitat-suitability-7"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="phechr.html"><a href="phechr.html#model-thresholds-7"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="phechr.html"><a href="phechr.html#variable-importance-7"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="phechr.html"><a href="phechr.html#marginal-responses-7"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="phechr.html"><a href="phechr.html#habitat-and-conservation-associations-7"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="phechr.html"><a href="phechr.html#conservation-prioritisation-7"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="sidlen.html"><a href="sidlen.html"><i class="fa fa-check"></i><em>Sidera lenis</em> (SIDLEN)</a>
+<ul>
+<li class="chapter" data-level="" data-path="sidlen.html"><a href="sidlen.html#model-description-8"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="sidlen.html"><a href="sidlen.html#expert-assessment-scores-8"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="sidlen.html"><a href="sidlen.html#statistical-evaluation-8"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="sidlen.html"><a href="sidlen.html#conservation-prioritisation-summary-8"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="sidlen.html"><a href="sidlen.html#model-development-history-8"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="sidlen.html"><a href="sidlen.html#habitat-suitability-8"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="sidlen.html"><a href="sidlen.html#model-thresholds-8"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="sidlen.html"><a href="sidlen.html#variable-importance-8"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="sidlen.html"><a href="sidlen.html#marginal-responses-8"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="sidlen.html"><a href="sidlen.html#habitat-and-conservation-associations-8"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="sidlen.html"><a href="sidlen.html#conservation-prioritisation-8"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="skeodo.html"><a href="skeodo.html"><i class="fa fa-check"></i><em>Skeletocutis odora</em> (SKEODO)</a>
+<ul>
+<li class="chapter" data-level="" data-path="skeodo.html"><a href="skeodo.html#model-description-9"><i class="fa fa-check"></i>Model description</a></li>
+<li class="chapter" data-level="" data-path="skeodo.html"><a href="skeodo.html#expert-assessment-scores-9"><i class="fa fa-check"></i>Expert assessment scores</a></li>
+<li class="chapter" data-level="" data-path="skeodo.html"><a href="skeodo.html#statistical-evaluation-9"><i class="fa fa-check"></i>Statistical evaluation</a></li>
+<li class="chapter" data-level="" data-path="skeodo.html"><a href="skeodo.html#conservation-prioritisation-summary-9"><i class="fa fa-check"></i>Conservation prioritisation summary</a></li>
+<li class="chapter" data-level="" data-path="skeodo.html"><a href="skeodo.html#model-development-history-9"><i class="fa fa-check"></i>Model development history</a></li>
+<li class="chapter" data-level="" data-path="skeodo.html"><a href="skeodo.html#habitat-suitability-9"><i class="fa fa-check"></i>Habitat suitability</a></li>
+<li class="chapter" data-level="" data-path="skeodo.html"><a href="skeodo.html#model-thresholds-9"><i class="fa fa-check"></i>Model thresholds</a></li>
+<li class="chapter" data-level="" data-path="skeodo.html"><a href="skeodo.html#variable-importance-9"><i class="fa fa-check"></i>Variable importance</a></li>
+<li class="chapter" data-level="" data-path="skeodo.html"><a href="skeodo.html#marginal-responses-9"><i class="fa fa-check"></i>Marginal responses</a></li>
+<li class="chapter" data-level="" data-path="skeodo.html"><a href="skeodo.html#habitat-and-conservation-associations-9"><i class="fa fa-check"></i>Habitat and conservation associations</a></li>
+<li class="chapter" data-level="" data-path="skeodo.html"><a href="skeodo.html#conservation-prioritisation-9"><i class="fa fa-check"></i>Conservation prioritisation</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="references.html"><a href="references.html"><i class="fa fa-check"></i>References</a></li>
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">HiQBioDiv results: Poroid Fungi</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="phechr" class="section level1 unnumbered hasAnchor">
+<h1><em>Phellinus chrysoloma</em> (PHECHR)<a href="phechr.html#phechr" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<div id="model-description-7" class="section level3 unnumbered hasAnchor">
+<h3>Model description<a href="phechr.html#model-description-7" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>Occurrence and background data were divided into model-training with four block spatial cross-validation data and an independent test set. Sampling-bias/background treatment: <strong>Combination of Phenology Weighted Target Group and DoY Weighted Habitat Inventories</strong>. Observations were retained only where accumulated LULC change within the 1 ha analysis cell from the year of observation to 2024 did not exceed 50%; accumulated LULC change within the home-range radius around the analysis cell was not used for observation filtering.</p>
+<p>The final data set contained <strong>180</strong> presence records: <strong>135</strong> for training with four spatial block cross-validation and <strong>45</strong> for independent testing. Training background contained <strong>30005</strong> locations, with <strong>9995</strong> additional independent-test background locations.</p>
+</div>
+<div id="expert-assessment-scores-7" class="section level3 unnumbered hasAnchor">
+<h3>Expert assessment scores<a href="phechr.html#expert-assessment-scores-7" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<ul>
+<li><strong>Marginal responses and variable importance score:</strong> 5 (excellent ecological interpretability)</li>
+<li><strong>Map score:</strong> 5 (excellent agreement with known distribution)</li>
+<li><strong>Applicability score:</strong> 5 (very high applicability)</li>
+</ul>
+<!-- BEGIN USER:expert_evaluation -->
+<!-- END USER:expert_evaluation -->
+</div>
+<div id="statistical-evaluation-7" class="section level3 unnumbered hasAnchor">
+<h3>Statistical evaluation<a href="phechr.html#statistical-evaluation-7" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>The final model had a training TSS of <strong>0.671</strong>, with a training-derived cloglog threshold of <strong>0.295</strong>. Combined training AUC was <strong>0.911</strong> and combined test AUC was <strong>0.888</strong>.</p>
+<div id="spatial-cross-validation-7" class="section level4 unnumbered hasAnchor">
+<h4>Spatial cross-validation<a href="phechr.html#spatial-cross-validation-7" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<ul>
+<li><strong>AUC:</strong> 0.8893 ± 0.0292; null models: 0.4881 ± 0.0412; z = 9.7419, p &lt; 0.001</li>
+<li><strong>CBI:</strong> 0.848 ± 0.0382; null models: 0.0077 ± 0.174; z = 4.8302, p &lt; 0.001</li>
+<li><strong>OR10:</strong> 0.1631 ± 0.0387; null models: 0.2546 ± 0.0641; z = -1.4274, p = 0.077</li>
+<li><strong>ORMTP:</strong> 0.0152 ± 0.0303; null models: 0.0468 ± 0.0502; z = -0.631, p = 0.264</li>
+</ul>
+</div>
+<div id="independent-testing-7" class="section level4 unnumbered hasAnchor">
+<h4>Independent testing<a href="phechr.html#independent-testing-7" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<ul>
+<li><strong>TSS:</strong> 0.667; <strong>sensitivity:</strong> 0.889; <strong>specificity:</strong> 0.778</li>
+<li><strong>AUC:</strong> 0.895; null models: 0.5155 ± 0.1476; z = 2.5719, p = 0.005</li>
+<li><strong>CBI:</strong> 0.865; null models: 0.0807 ± 0.5947; z = 1.3188, p = 0.094</li>
+<li><strong>OR10:</strong> 0.111; null models: 0.2064 ± 0.1522; z = -0.6265, p = 0.266</li>
+<li><strong>ORMTP:</strong> 0; null models: 0.0238 ± 0.0387; z = -0.6141, p = 0.27</li>
+</ul>
+</div>
+</div>
+<div id="conservation-prioritisation-summary-7" class="section level3 unnumbered hasAnchor">
+<h3>Conservation prioritisation summary<a href="phechr.html#conservation-prioritisation-summary-7" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<p>The primary priority area covers <strong>6.3%</strong> of Latvia and contains <strong>27.5%</strong> of the summed habitat suitability (apparent population proxy).</p>
+<p>The broader high importance area covers <strong>20.9%</strong> of Latvia and contains <strong>59.3%</strong> of the summed habitat suitability.</p>
+<p>For comparison, the area classified as suitable using the maximum training sensitivity plus specificity habitat suitability threshold contains <strong>59.3%</strong> of the apparent population.</p>
+</div>
+<div id="model-development-history-7" class="section level3 unnumbered hasAnchor">
+<h3>Model development history<a href="phechr.html#model-development-history-7" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<!-- BEGIN USER:version_evolution -->
+<p>Describe model-version changes here. R chunks may be included in this block.</p>
+<!-- END USER:version_evolution -->
+</div>
+<div id="habitat-suitability-7" class="section level2 unnumbered hasAnchor">
+<h2>Habitat suitability<a href="phechr.html#habitat-suitability-7" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p><img src="results/PHECHR_v0c1_CE/PicHSmap_PHECHR.png" style="width:100.0%" /></p>
+<p>Predicted continuous habitat suitability across Latvia. The warmer the colour, the higher is the predicted habitat suitability. Value in the middle of the legend corresponds to the maximum training sensitivity plus specificity threshold. For full-resolution results, refer to the <a href="https://doi.org/10.5281/zenodo.25010104">repository</a> or the <a href="https://hiqbiodiv.github.io/HiQBioDiv_SDMs_PoroidFungi/">online document</a>.</p>
+</div>
+<div id="model-thresholds-7" class="section level2 unnumbered hasAnchor">
+<h2>Model thresholds<a href="phechr.html#model-thresholds-7" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Alternative threshold selection criteria for converting continuous habitat suitability predictions into binary representations of suitable and unsuitable habitat.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left;">
+Threshold
+</th>
+<th style="text-align:right;">
+Cloglog value
+</th>
+<th style="text-align:right;">
+Fractional predicted area
+</th>
+<th style="text-align:right;">
+Training omission rate
+</th>
+<th style="text-align:right;">
+Test omission rate
+</th>
+<th style="text-align:left;">
+P-values
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+Minimum training presence
+</td>
+<td style="text-align:right;">
+0.0317069
+</td>
+<td style="text-align:right;">
+0.7639115
+</td>
+<td style="text-align:right;">
+0.0000000
+</td>
+<td style="text-align:right;">
+0.0000000
+</td>
+<td style="text-align:left;">
+&lt;0.0001
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Equal training sensitivity and specificity
+</td>
+<td style="text-align:right;">
+0.3406670
+</td>
+<td style="text-align:right;">
+0.1787172
+</td>
+<td style="text-align:right;">
+0.1777778
+</td>
+<td style="text-align:right;">
+0.0008927
+</td>
+<td style="text-align:left;">
+&lt;0.0001
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Maximum training sensitivity plus specificity
+</td>
+<td style="text-align:right;">
+0.2951805
+</td>
+<td style="text-align:right;">
+0.2105385
+</td>
+<td style="text-align:right;">
+0.1185185
+</td>
+<td style="text-align:right;">
+0.0004959
+</td>
+<td style="text-align:left;">
+&lt;0.0001
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Equal test sensitivity and specificity
+</td>
+<td style="text-align:right;">
+0.3362244
+</td>
+<td style="text-align:right;">
+0.1815045
+</td>
+<td style="text-align:right;">
+0.1629630
+</td>
+<td style="text-align:right;">
+0.0008927
+</td>
+<td style="text-align:left;">
+&lt;0.0001
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Maximum test sensitivity plus specificity
+</td>
+<td style="text-align:right;">
+0.3026139
+</td>
+<td style="text-align:right;">
+0.2048313
+</td>
+<td style="text-align:right;">
+0.1333333
+</td>
+<td style="text-align:right;">
+0.0004959
+</td>
+<td style="text-align:left;">
+&lt;0.0001
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Minimum training presence (MTP)</strong> retains all training occurrences. <strong>Equal sensitivity and specificity (ESS)</strong> minimises the difference between sensitivity and specificity. <strong>Maximum sensitivity plus specificity (MSS)</strong> maximises the sum of sensitivity and specificity. ESS and MSS thresholds are calculated separately using training and independent test data. <strong>Cloglog value</strong> indicates the continuous habitat suitability threshold. <strong>Fractional predicted area</strong> represents the proportion of training background locations classified as suitable. <strong>Training omission rate</strong> represents the proportion of training occurrences classified as unsuitable. <strong>Test omission rate</strong> reports the omission statistic for independent test data as calculated by SDMtune. <strong>P-values</strong> are obtained from the one-tailed exact binomial test implemented in SDMtune, intended to assess whether predictions perform better than expected by chance.</p>
+</div>
+<div id="variable-importance-7" class="section level2 unnumbered hasAnchor">
+<h2>Variable importance<a href="phechr.html#variable-importance-7" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p><img src="results/PHECHR_v0c1_CE/PicVarImpVIFs_PHECHR.png" style="width:100.0%" /></p>
+<p>Importance (mean and standard deviation from 99 permutations, on the x-axis) of the ecogeographical variables (first y-axis, left side), and their variance inflation factor values (second y-axis, right side). For full-resolution results, refer to the <a href="https://doi.org/10.5281/zenodo.25010104">repository</a> or the <a href="https://hiqbiodiv.github.io/HiQBioDiv_SDMs_PoroidFungi/">online document</a>.</p>
+</div>
+<div id="marginal-responses-7" class="section level2 unnumbered hasAnchor">
+<h2>Marginal responses<a href="phechr.html#marginal-responses-7" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p><img src="results/PHECHR_v0c1_CE/PicMargResp_PHECHR.png" style="width:100.0%" /></p>
+<p>Marginalised for arithmetic mean response curves illustrating the effect of each ecogeographical variable on the habitat suitability when all the other variables have their arithmetic mean values. The y-axis shows the predicted habitat suitability (cloglog-transformed), while the x-axis shows the standardised (centred and scaled) value of the ecogeographical variable. Dots at a value of 1 on the y-axis illustrate presence locations in the environment (on the x-axis), while dots at a value of 0 illustrate background locations used in modelling. For full-resolution results, refer to the <a href="https://doi.org/10.5281/zenodo.25010104">repository</a> or the <a href="https://hiqbiodiv.github.io/HiQBioDiv_SDMs_PoroidFungi/">online document</a>.</p>
+</div>
+<div id="habitat-and-conservation-associations-7" class="section level2 unnumbered hasAnchor">
+<h2>Habitat and conservation associations<a href="phechr.html#habitat-and-conservation-associations-7" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p><img src="results/PHECHR_v0c1_CE/PicAssoc_PHECHR.png" style="width:100.0%" /></p>
+<p>Associations between predicted suitability and: (A) land use/land cover classes, (B) Natura 2000 status, (C) stratified EU protected habitat classes, (D) conservation regime, and (E) EU protected habitats. The y-axis (in panels A, B, C, and D, but x-axis in panel E) show continuous relative suitability index (derivative of Manly’s index of preference). Colours in (C) and (E) correspond to stratified EU protected habitat classes. For classifications composed of multiple individual polygons, polygon-level indices were additionally calculated to show within-category variation. The figures therefore combine category-level estimates (black points) with the distributions of polygon-level values (boxplots, where applicable, grey dots are outliers). Labels above and below the panels (where applicable) report, respectively, the percentage of total predicted suitability and the percentage of mapped area represented by each category. For full-resolution results, refer to the <a href="https://doi.org/10.5281/zenodo.25010104">repository</a> or the <a href="https://hiqbiodiv.github.io/HiQBioDiv_SDMs_PoroidFungi/">online document</a>.</p>
+</div>
+<div id="conservation-prioritisation-7" class="section level2 unnumbered hasAnchor">
+<h2>Conservation prioritisation<a href="phechr.html#conservation-prioritisation-7" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p><img src="results/PHECHR_v0c1_CE/PicPrior_PHECHR.png" style="width:85.0%" /></p>
+<p>Single-species conservation prioritisation focusing on maximisation of core area protection (CAZMAX) while accounting for site connectivity: (A) relative site rank; (B) relationship between apparent-population and extinction-risk curves with a simplified classification, spatially demonstrated in the bottom row; (C) spatial distribution of the proposed classification of site-prioritisation results. For full-resolution results, refer to the <a href="https://doi.org/10.5281/zenodo.25010104">repository</a> or the <a href="https://hiqbiodiv.github.io/HiQBioDiv_SDMs_PoroidFungi/">online document</a>.</p>
+
+</div>
+</div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="phasch.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="sidlen.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+  "sharing": {
+    "github": false,
+    "facebook": false,
+    "twitter": false,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": "https://github.com/HiQBioDiv/HiQBioDiv_SDMs_PoroidFungi/edit/main/book/species/PHECHR.Rmd",
+    "text": "Edit"
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": null,
+    "text": null
+  },
+  "download": ["HiQBioDiv-SDMs.pdf"],
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "section",
+    "scroll_highlight": true
+  }
+});
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    var src = "true";
+    if (src === "" || src === "true") src = "https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/latest.js?config=TeX-MML-AM_CHTML";
+    if (location.protocol !== "file:")
+      if (/^https?:/.test(src))
+        src = src.replace(/^https?:/, '');
+    script.src = src;
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+</body>
+
+</html>

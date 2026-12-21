@@ -1,3 +1,11 @@
 code,group,scientific_name,account_name,result_dir,sort_order
-BOMBOM,Amphibia,Bombina bombina,Bombina bombina (BOMBOM),results/BOMBOMv2b,1
-CORAUS,Reptilia,Coronella austriaca,Coronella austriaca (CORAUS),results/CORAUSv2b1_2014_cv,2
+FLACIT,PoroidFungi,Flaviporus citrinellus,Flaviporus citrinellus (FLACIT),results/FLACIT_v0c1_CEhr,1
+FUSFER,PoroidFungi,Fuscoporia ferruginosa,Fuscoporia ferruginosa (FUSFER),results/FUSFER_v1c1_CE,2
+GLOPAN,PoroidFungi,Gloeoporus pannocinctus,Gloeoporus pannocinctus (GLOPAN),results/GLOPANv0c1,3
+HAPCRO,PoroidFungi,Hapalopilus croceus,Hapalopilus croceus (HAPCRO),results/HAPCROv0c1,4
+HERCOR,PoroidFungi,Hericium coralloides,Hericium coralloides (HERCOR),results/HERCOR_v1c1_CE,5
+JUNPSE,PoroidFungi,Junghuhnia pseudozilingiana,Junghuhnia pseudozilingiana (JUNPSE),results/JUNPSE_v1c1_CE,6
+PHASCH,PoroidFungi,Phaeolus schweinitzii,Phaeolus schweinitzii (PHASCH),results/PHASCH_v3c1_CE,7
+PHECHR,PoroidFungi,Phellinus chrysoloma,Phellinus chrysoloma (PHECHR),results/PHECHR_v0c1_CE,8
+SIDLEN,PoroidFungi,Sidera lenis,Sidera lenis (SIDLEN),results/SIDLEN_v2c1_CE,9
+SKEODO,PoroidFungi,Skeletocutis odora,Skeletocutis odora (SKEODO),results/SKEODO_v0c1_CE,10
