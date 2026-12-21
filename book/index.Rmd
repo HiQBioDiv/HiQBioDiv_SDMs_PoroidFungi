@@ -15,6 +15,7 @@ github-repo: HiQBioDiv/HiQBioDiv_SDMs_PoroidFungi
 
 # About {-}
 
+
 This book presents species distribution modelling results and their subsequent 
 analyses for the HiQBioDiv taxonomic group: **Poroid Fungi**. It provides a 
 harmonised scientific and technical reference for understanding species–environment 
