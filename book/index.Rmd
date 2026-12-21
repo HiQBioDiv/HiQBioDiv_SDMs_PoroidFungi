@@ -1,6 +1,6 @@
 ---
 title: "HiQBioDiv results: Poroid Fungi"
-author: "Andris Avotins"
+author: "Andris Avotins, Ivars Leimanis, Vineta Vērpēja, Betija Rubene"
 date: "2026"
 site: bookdown::bookdown_site
 documentclass: book
